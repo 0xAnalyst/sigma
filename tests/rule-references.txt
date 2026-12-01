@@ -4011,3 +4011,14 @@ https://www.virustotal.com/gui/file/6f0f20da34396166df352bf301b3c59ef42b0bc67f52
 https://learn.microsoft.com/en-us/dotnet/framework/tools/installutil-exe-installer-tool
 https://research.nccgroup.com/2022/07/13/climbing-mount-everest-black-byte-bytes-back/
 https://web.archive.org/web/20230329153811/https://blog.menasec.net/2019/02/threat-huting-10-impacketsecretdump.html
+https://www.huntress.com/blog/moveit-transfer-critical-vulnerability-rapid-response
+https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-windowsai#disableaidataanalysis
+https://learn.microsoft.com/en-us/windows/win32/msi/event-logging
+https://cloud.google.com/blog/topics/threat-intelligence/evolution-of-fin7/
+https://learn.microsoft.com/en-us/sql/t-sql/statements/alter-server-audit-transact-sql?view=sql-server-ver16
+https://www.fortalicesolutions.com/posts/hiding-behind-the-front-door-with-azure-domain-fronting
+https://tria.ge/240225-jlylpafb24/behavioral1/analog?main_event=Registry&op=SetValueKeyInt
+https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks-create
+https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository
+https://www.cyberciti.biz/faq/linux-remove-user-command/
+https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/get-acl?view=powershell-7.4
